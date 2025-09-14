@@ -1,0 +1,40 @@
+.stl-div1{
+                border-radius: 100px;
+            }
+            .stl-p1{
+                font-size: 50px;
+                font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                color: rgb(240, 230, 230);
+                text-align: center;
+                background-color: crimson;
+                padding-top: 15px;
+                padding-bottom: 45px;
+                padding-left: 10px;
+                padding-right: 10px;
+                vertical-align: top;
+                margin-bottom: 0%;
+                margin-top: 0%;
+            }
+            .stl-p2{
+                font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                color: rgb(240, 230, 230);
+                text-align: right;
+                background-color: rgb(223, 96, 121);
+                padding-top: 20px;
+                padding-bottom: 20px;
+                padding-left: 10px;
+                padding-right: 10px;
+                margin-top: 0%;
+
+            }
+            .stl-p2:hover{
+                font-weight: bold;
+                text-underline-position: auto;
+            }
+            .stl-logo{
+                height: 177px;
+                width: 177px;
+                position: absolute;
+                top: 8px;
+                left: 7px;
+            }
